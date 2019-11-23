@@ -1,4 +1,4 @@
-The configurator requires __Python 3__ to be installed on your system. There are no strictly required dependencies on Python modules that are not part of the standard library. All the JavaScript libraries and fonts are loaded from CDN (which means the configurator does __not work when you are offline__). The optional [GitPython](https://gitpython.readthedocs.io/) and [pyotp](https://github.com/pyotp/pyotp) modules will be automatically installed when installing the configurator via the `pip` command.  
+The configurator requires __Python 3__ to be installed on your system. There are no strictly required dependencies on Python modules that are not part of the standard library. All the JavaScript libraries and fonts are loaded from CDN until (and including) version `0.3.7` (which means the configurator does __not work when you are offline__). The optional [GitPython](https://gitpython.readthedocs.io/) and [pyotp](https://github.com/pyotp/pyotp) modules will be automatically installed when installing the configurator via the `pip` command.  
 After performing one of the standalone installation methods, you might want to proceed by reading the [Daemonizing](https://github.com/danielperna84/hass-configurator/wiki/Daemonizing) instructions.
 
 ## Standalone installation (using `pip`, recommended)
@@ -6,7 +6,7 @@ As of version `0.3.5` the configurator is available as a package on [PyPI](https
 To start the configurator, execute `hass-configurator` in your shell. Append the `-h` flag to see which options are available.  
 A particularily useful command is `hass-configurator -seb ${PWD}`, which starts the configurator in standalone-mode (it hides some Home Assistant related panels and doesn't try to communicate with the Home Assistant API), and locks access to the files and folders within the folder the command has been executed from.
 
-## Standalone installation (legacy)
+## Standalone installation (legacy, version 0.3.7, no more updates planned)
 - Copy [configurator.py](https://github.com/danielperna84/hass-configurator/blob/master/configurator.py) to your Home Assistant configuration directory (e.g `/home/homeassistant/.homeassistant`)
     - `wget https://raw.githubusercontent.com/danielperna84/hass-configurator/master/configurator.py` or
     - `curl -O https://raw.githubusercontent.com/danielperna84/hass-configurator/master/configurator.py`
